@@ -34,6 +34,8 @@ label { display: grid; gap: 8px; font-weight: 600; }
 .totals > [hidden] { display: none; }
 dd { margin: 0; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .grand-total { border-top: 2px solid #174e94; font-weight: 700; font-size: clamp(1.25rem, 4vw, 1.6rem); }
+.totals > #amount-in-words-row { display: block; line-height: 1.6; }
+#amount-in-words { white-space: normal; text-align: left; overflow-wrap: anywhere; }
 .service-catalog > .hint { margin: -8px 0 20px; }
 .catalog-filters { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: 16px; align-items: end; margin-bottom: 20px; }
 .catalog-filters { margin-top: 20px; }
